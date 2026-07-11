@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Bilal Uygur profil banneri</title>
+  <desc id="desc">AI urunleri, acik kaynak ve Turkce agent skill'leri gelistiren Bilal Uygur.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262d" stroke-width="1"/>
+    </pattern>
+    <clipPath id="terminal-clip">
+      <rect x="820" y="64" width="300" height="212" rx="8"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="340" rx="12" fill="#0d1117"/>
+  <rect width="1200" height="340" rx="12" fill="url(#grid)" opacity="0.72"/>
+  <rect x="0" y="0" width="10" height="340" rx="5" fill="#2f81f7"/>
+
+  <rect x="72" y="70" width="82" height="7" rx="3.5" fill="#3fb950"/>
+  <rect x="160" y="70" width="34" height="7" rx="3.5" fill="#d29922"/>
+  <text x="72" y="145" fill="#f0f6fc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="62" font-weight="700">Bilal Uygur</text>
+  <text x="74" y="193" fill="#b1bac4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="500">AI Product Builder  |  Developer  |  Genç Girişimci</text>
+  <text x="74" y="244" fill="#58a6ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21">Fikirleri çalışan, sade ve kullanışlı ürünlere dönüştürüyorum.</text>
+
+  <rect x="820" y="64" width="300" height="212" rx="8" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <g clip-path="url(#terminal-clip)">
+    <rect x="820" y="64" width="300" height="38" fill="#21262d"/>
+    <circle cx="844" cy="83" r="5" fill="#f85149"/>
+    <circle cx="862" cy="83" r="5" fill="#d29922"/>
+    <circle cx="880" cy="83" r="5" fill="#3fb950"/>
+    <text x="844" y="137" fill="#8b949e" font-family="Consolas, monospace" font-size="18">$ fikir</text>
+    <text x="844" y="172" fill="#58a6ff" font-family="Consolas, monospace" font-size="18">  &gt; çalışan ürün</text>
+    <text x="844" y="207" fill="#3fb950" font-family="Consolas, monospace" font-size="18">  &gt; gerçek değer</text>
+    <rect x="844" y="232" width="11" height="20" fill="#d29922"/>
+  </g>
+
+  <text x="1120" y="316" text-anchor="end" fill="#6e7681" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">github.com/bilaluygurofficial</text>
+</svg>
