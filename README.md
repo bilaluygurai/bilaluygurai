@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://ucuztoken.com"><img src="https://img.shields.io/badge/UcuzToken.com-0B1020?style=for-the-badge&logo=lightning&logoColor=22D3EE" alt="UcuzToken.com" /></a>
   <a href="https://bilaluygurai.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portföy-0B1020?style=for-the-badge&logo=githubpages&logoColor=A78BFA" alt="Portföy" /></a>
+  <a href="https://www.youtube.com/@BilalUygurAI"><img src="https://img.shields.io/badge/YouTube-0B1020?style=for-the-badge&logo=youtube&logoColor=FF0033" alt="YouTube" /></a>
   <a href="mailto:bilalug930@gmail.com"><img src="https://img.shields.io/badge/E--posta-0B1020?style=for-the-badge&logo=gmail&logoColor=C084FC" alt="E-posta" /></a>
   <img src="https://komarev.com/ghpvc/?username=bilaluygurai&style=for-the-badge&color=7c3aed&label=PROFİL+GÖRÜNTÜLENME" alt="Profil görüntülenme" />
 </p>
@@ -21,16 +22,17 @@
 
 ```python
 class BilalUygur:
-    rol       = "AI Native Developer & Genç Girişimci"
-    konum     = "Türkiye 🇹🇷"
-    kodlama   = "7 yaşından beri"
+    rol     = "AI Native Developer & Girişimci"
+    konum   = "Türkiye 🇹🇷"
+    kodlama = "7 yaşından beri"
 
-    şu_an     = ["UcuzToken — AI API Gateway", "GörevBank — aile puan sistemi"]
-    odak      = ["LLM altyapısı", "AI agent'ları", "MCP & otomasyon", "Türkçe agent skill'leri"]
-    araçlar   = ["Claude Code", "Codex", "Gemini", "Cursor"]
+    şu_an   = ["UcuzToken", "GörevBank"]
+    odak    = ["LLM altyapısı", "AI agent'ları",
+               "MCP & otomasyon", "Türkçe skill'ler"]
+    araçlar = ["Claude Code", "Codex", "Gemini"]
 
     def felsefe(self):
-        return "Teknoloji amaç değil; doğru problemi sade bir deneyimle çözmenin aracı."
+        return "Doğru problemi, sade bir deneyimle çöz."
 ```
 
 <br />
@@ -157,6 +159,7 @@ AI ürünleri, geliştirici araçları, açık kaynak veya iş birliği hakkınd
 <p align="center">
   <a href="https://ucuztoken.com"><img src="https://img.shields.io/badge/UcuzToken-Ürünü_İncele-22D3EE?style=for-the-badge&labelColor=0B1020" alt="UcuzToken" /></a>
   <a href="https://bilaluygurai.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portföy-Projeleri_Gör-818CF8?style=for-the-badge&labelColor=0B1020" alt="Portföy" /></a>
+  <a href="https://www.youtube.com/@BilalUygurAI"><img src="https://img.shields.io/badge/YouTube-Kanala_Göz_At-FF0033?style=for-the-badge&labelColor=0B1020" alt="YouTube" /></a>
   <a href="mailto:bilalug930@gmail.com"><img src="https://img.shields.io/badge/E--posta-Bana_Ulaş-C084FC?style=for-the-badge&labelColor=0B1020" alt="E-posta" /></a>
 </p>
 
